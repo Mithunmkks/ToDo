@@ -1,12 +1,12 @@
-package com.example.ToDo;
+package com.example.ToDo.Controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-public class MyClass {
-    @GetMapping("Hello")
-    public String SayHello(){
-        return "Hello World";
+public class HealthCheck {
+    @GetMapping("/health")
+    public String healthCheck(){
+        return "OK";
     }
 }
